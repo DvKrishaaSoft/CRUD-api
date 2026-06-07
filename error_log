@@ -1,0 +1,1398 @@
+[28-Feb-2024 11:16:25 UTC] PHP Parse error:  syntax error, unexpected identifier "print_r" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 6
+[28-Feb-2024 11:16:27 UTC] PHP Parse error:  syntax error, unexpected identifier "print_r" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 6
+[28-Feb-2024 11:23:27 UTC] PHP Parse error:  syntax error, unexpected identifier "print_r" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 6
+[28-Feb-2024 11:23:29 UTC] PHP Parse error:  syntax error, unexpected identifier "print_r" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 6
+[28-Feb-2024 11:25:57 UTC] PHP Warning:  Undefined variable $dbname in /home/c5991cl6vnq7/public_html/test/api/config.php on line 8
+[28-Feb-2024 11:26:00 UTC] PHP Warning:  Undefined variable $dbname in /home/c5991cl6vnq7/public_html/test/api/config.php on line 8
+[28-Feb-2024 11:26:01 UTC] PHP Warning:  Undefined variable $dbname in /home/c5991cl6vnq7/public_html/test/api/config.php on line 8
+[28-Feb-2024 11:26:01 UTC] PHP Warning:  Undefined variable $dbname in /home/c5991cl6vnq7/public_html/test/api/config.php on line 8
+[28-Feb-2024 11:26:14 UTC] PHP Parse error:  syntax error, unexpected identifier "print_r" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 6
+[28-Feb-2024 11:30:58 UTC] PHP Parse error:  syntax error, unexpected identifier "print_r" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 6
+[28-Feb-2024 11:31:08 UTC] PHP Parse error:  syntax error, unexpected identifier "print_r" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 6
+[28-Feb-2024 11:33:19 UTC] PHP Parse error:  syntax error, unexpected identifier "successfully”", expecting "," or ";" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[28-Feb-2024 11:33:52 UTC] PHP Parse error:  syntax error, unexpected identifier "successfully”", expecting "," or ";" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[28-Feb-2024 11:35:09 UTC] PHP Parse error:  syntax error, unexpected identifier "successfully”", expecting "," or ";" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[28-Feb-2024 11:35:44 UTC] PHP Parse error:  syntax error, unexpected identifier "successfully”", expecting "," or ";" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[28-Feb-2024 11:35:55 UTC] PHP Warning:  mysqli_connect(): php_network_getaddresses: getaddrinfo for ftp.krishaasoft.com failed: Name or service not known in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 10
+[28-Feb-2024 11:35:55 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: php_network_getaddresses: getaddrinfo for ftp.krishaasoft.com failed: Name or service not known in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:10
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php(10): mysqli_connect()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 10
+[28-Feb-2024 11:36:00 UTC] PHP Warning:  mysqli_connect(): php_network_getaddresses: getaddrinfo for ftp.krishaasoft.com failed: Name or service not known in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 10
+[28-Feb-2024 11:36:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: php_network_getaddresses: getaddrinfo for ftp.krishaasoft.com failed: Name or service not known in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:10
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php(10): mysqli_connect()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 10
+[28-Feb-2024 11:39:04 UTC] PHP Warning:  mysqli::__construct(): php_network_getaddresses: getaddrinfo for ftp.krishaasoft.com failed: Name or service not known in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 4
+[28-Feb-2024 11:39:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: php_network_getaddresses: getaddrinfo for ftp.krishaasoft.com failed: Name or service not known in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:4
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php(4): mysqli->__construct()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 4
+[28-Feb-2024 11:39:07 UTC] PHP Warning:  mysqli::__construct(): php_network_getaddresses: getaddrinfo for ftp.krishaasoft.com failed: Name or service not known in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 4
+[28-Feb-2024 11:39:07 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: php_network_getaddresses: getaddrinfo for ftp.krishaasoft.com failed: Name or service not known in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:4
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php(4): mysqli->__construct()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 4
+[28-Feb-2024 11:43:14 UTC] PHP Warning:  mysqli::__construct(): php_network_getaddresses: getaddrinfo for ftp.krishaasoft.com failed: Name or service not known in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 4
+[28-Feb-2024 11:43:14 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: php_network_getaddresses: getaddrinfo for ftp.krishaasoft.com failed: Name or service not known in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:4
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php(4): mysqli->__construct()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 4
+[28-Feb-2024 11:43:16 UTC] PHP Warning:  mysqli::__construct(): php_network_getaddresses: getaddrinfo for ftp.krishaasoft.com failed: Name or service not known in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 4
+[28-Feb-2024 11:43:16 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: php_network_getaddresses: getaddrinfo for ftp.krishaasoft.com failed: Name or service not known in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:4
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php(4): mysqli->__construct()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 4
+[28-Feb-2024 11:43:20 UTC] PHP Warning:  mysqli::__construct(): php_network_getaddresses: getaddrinfo for ftp.krishaasoft.com failed: Name or service not known in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 4
+[28-Feb-2024 11:43:20 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: php_network_getaddresses: getaddrinfo for ftp.krishaasoft.com failed: Name or service not known in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:4
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php(4): mysqli->__construct()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 4
+[28-Feb-2024 11:44:02 UTC] PHP Warning:  mysqli::__construct(): php_network_getaddresses: getaddrinfo for ftp.krishaasoft.com failed: Name or service not known in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 4
+[28-Feb-2024 11:44:02 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: php_network_getaddresses: getaddrinfo for ftp.krishaasoft.com failed: Name or service not known in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:4
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php(4): mysqli->__construct()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 4
+[28-Feb-2024 11:44:03 UTC] PHP Warning:  mysqli::__construct(): php_network_getaddresses: getaddrinfo for ftp.krishaasoft.com failed: Name or service not known in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 4
+[28-Feb-2024 11:44:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: php_network_getaddresses: getaddrinfo for ftp.krishaasoft.com failed: Name or service not known in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:4
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php(4): mysqli->__construct()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 4
+[28-Feb-2024 11:44:05 UTC] PHP Warning:  mysqli::__construct(): php_network_getaddresses: getaddrinfo for ftp.krishaasoft.com failed: Name or service not known in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 4
+[28-Feb-2024 11:44:05 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: php_network_getaddresses: getaddrinfo for ftp.krishaasoft.com failed: Name or service not known in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:4
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php(4): mysqli->__construct()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 4
+[28-Feb-2024 11:44:43 UTC] PHP Warning:  mysqli::__construct(): php_network_getaddresses: getaddrinfo for ftp.krishaasoft.com failed: Name or service not known in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 5
+[28-Feb-2024 11:44:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: php_network_getaddresses: getaddrinfo for ftp.krishaasoft.com failed: Name or service not known in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:5
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php(5): mysqli->__construct()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 5
+[28-Feb-2024 11:46:33 UTC] PHP Parse error:  syntax error, unexpected single-quoted string "students" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 12
+[28-Feb-2024 11:46:33 UTC] PHP Parse error:  syntax error, unexpected single-quoted string "students" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 12
+[28-Feb-2024 11:48:00 UTC] PHP Parse error:  syntax error, unexpected single-quoted string "students" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 12
+[28-Feb-2024 11:48:02 UTC] PHP Parse error:  syntax error, unexpected single-quoted string "students" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 12
+[28-Feb-2024 12:01:48 UTC] PHP Parse error:  syntax error, unexpected token "else" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 27
+[28-Feb-2024 12:01:49 UTC] PHP Parse error:  syntax error, unexpected token "else" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 27
+[28-Feb-2024 12:03:05 UTC] PHP Parse error:  syntax error, unexpected token "else" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 31
+[28-Feb-2024 12:03:18 UTC] PHP Parse error:  syntax error, unexpected token "else" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 31
+[28-Feb-2024 12:04:22 UTC] PHP Parse error:  syntax error, unexpected token "else" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 31
+[28-Feb-2024 12:04:24 UTC] PHP Parse error:  syntax error, unexpected token "else" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 31
+[28-Feb-2024 12:05:07 UTC] PHP Parse error:  syntax error, unexpected token "else" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 31
+[28-Feb-2024 12:05:08 UTC] PHP Parse error:  syntax error, unexpected token "else" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 31
+[28-Feb-2024 12:07:56 UTC] PHP Parse error:  syntax error, unexpected token "else" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 31
+[28-Feb-2024 12:08:34 UTC] PHP Parse error:  syntax error, unexpected token "else" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 33
+[28-Feb-2024 12:08:36 UTC] PHP Parse error:  syntax error, unexpected token "else" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 33
+[28-Feb-2024 12:08:38 UTC] PHP Parse error:  syntax error, unexpected token "else" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 33
+[28-Feb-2024 12:08:57 UTC] PHP Parse error:  syntax error, unexpected token "else" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 29
+[28-Feb-2024 12:09:56 UTC] PHP Parse error:  syntax error, unexpected token "}", expecting "," or ";" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 27
+[28-Feb-2024 12:10:00 UTC] PHP Parse error:  syntax error, unexpected token "}", expecting "," or ";" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 27
+[28-Feb-2024 12:10:40 UTC] PHP Parse error:  syntax error, unexpected token "}", expecting "," or ";" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 27
+[28-Feb-2024 12:10:54 UTC] PHP Parse error:  syntax error, unexpected token "}", expecting "," or ";" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 27
+[28-Feb-2024 12:14:13 UTC] PHP Parse error:  syntax error, unexpected token "}", expecting "," or ";" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 16
+[28-Feb-2024 12:21:29 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 7
+[28-Feb-2024 12:21:29 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 7
+[28-Feb-2024 12:21:34 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 7
+[28-Feb-2024 12:21:34 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 7
+[28-Feb-2024 12:39:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 17
+[28-Feb-2024 12:39:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 17
+[28-Feb-2024 12:40:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 17
+[28-Feb-2024 12:42:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 17
+[28-Feb-2024 12:42:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 17
+[28-Feb-2024 12:42:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 17
+[28-Feb-2024 12:45:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 17
+[28-Feb-2024 12:45:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 17
+[28-Feb-2024 12:45:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 17
+[28-Feb-2024 12:45:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 17
+[28-Feb-2024 12:46:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 17
+[28-Feb-2024 12:48:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 17
+[28-Feb-2024 12:48:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 17
+[28-Feb-2024 12:48:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 17
+[28-Feb-2024 12:48:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 17
+[28-Feb-2024 12:48:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 17
+[28-Feb-2024 12:48:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 17
+[28-Feb-2024 12:48:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 17
+[28-Feb-2024 12:53:49 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "json_output" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 15
+[28-Feb-2024 12:53:51 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "json_output" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 15
+[28-Feb-2024 12:53:54 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "json_output" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 15
+[28-Feb-2024 12:59:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 15
+[28-Feb-2024 12:59:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 15
+[28-Feb-2024 12:59:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 15
+[28-Feb-2024 13:03:36 UTC] PHP Parse error:  Unclosed '{' on line 12 does not match ')' in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 15
+[28-Feb-2024 13:03:38 UTC] PHP Parse error:  Unclosed '{' on line 12 does not match ')' in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 15
+[28-Feb-2024 13:04:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_fetch_all() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 15
+[28-Feb-2024 13:04:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_fetch_all() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 15
+[28-Feb-2024 13:30:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_result::MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 13
+[28-Feb-2024 13:30:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_result::MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 13
+[28-Feb-2024 13:31:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 13
+[28-Feb-2024 13:31:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 13
+[28-Feb-2024 13:31:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 13
+[28-Feb-2024 13:31:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 13
+[28-Feb-2024 13:31:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 13
+[28-Feb-2024 13:39:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function MYSQLI_ASSOC() in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 13
+[28-Feb-2024 13:59:08 UTC] PHP Warning:  Undefined variable $base in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 21
+[28-Feb-2024 13:59:08 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_close(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:21
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php(21): mysqli_close()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 21
+[28-Feb-2024 13:59:10 UTC] PHP Warning:  Undefined variable $base in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 21
+[28-Feb-2024 13:59:10 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_close(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:21
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php(21): mysqli_close()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 21
+[28-Feb-2024 13:59:12 UTC] PHP Warning:  Undefined variable $base in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 21
+[28-Feb-2024 13:59:12 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_close(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:21
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php(21): mysqli_close()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 21
+[28-Feb-2024 13:59:12 UTC] PHP Warning:  Undefined variable $base in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 21
+[28-Feb-2024 13:59:12 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_close(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:21
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php(21): mysqli_close()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 21
+[28-Feb-2024 14:06:24 UTC] PHP Parse error:  syntax error, unexpected variable "$row" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 16
+[28-Feb-2024 14:06:26 UTC] PHP Parse error:  syntax error, unexpected variable "$row" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 16
+[28-Feb-2024 14:07:07 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 12
+[28-Feb-2024 14:07:39 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 12
+[29-Feb-2024 11:32:20 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:32:20 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:32:20 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:32:20 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:32:21 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:32:21 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:32:21 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:32:21 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:32:24 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:32:24 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:32:24 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:32:24 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:33:24 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 12
+[29-Feb-2024 11:33:24 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:33:24 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:33:24 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:33:24 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:33:26 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 12
+[29-Feb-2024 11:33:26 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:33:26 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:33:26 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:33:26 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:33:26 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 12
+[29-Feb-2024 11:33:26 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:33:26 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:33:26 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:33:26 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:33:26 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 12
+[29-Feb-2024 11:33:26 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:33:26 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:33:26 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:33:26 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:33:27 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 12
+[29-Feb-2024 11:33:27 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:33:27 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:33:27 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[29-Feb-2024 11:33:27 UTC] PHP Warning:  Array to string conversion in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 18
+[01-Mar-2024 10:23:24 UTC] PHP Warning:  Undefined variable $json in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 10:23:24 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 18
+[01-Mar-2024 10:23:24 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:23:24 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:24
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(24): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:24:49 UTC] PHP Warning:  Undefined variable $json in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 10:24:49 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 18
+[01-Mar-2024 10:24:49 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:24:49 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:24
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(24): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:26:37 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 18
+[01-Mar-2024 10:26:37 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:26:37 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:24
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(24): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:26:49 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 18
+[01-Mar-2024 10:26:49 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:26:49 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:24
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(24): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:26:54 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 18
+[01-Mar-2024 10:26:54 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:26:54 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:24
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(24): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:30:07 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 18
+[01-Mar-2024 10:30:07 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:30:07 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:24
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(24): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:30:51 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 18
+[01-Mar-2024 10:30:51 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:30:51 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:24
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(24): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:30:52 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 18
+[01-Mar-2024 10:30:52 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:30:52 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:24
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(24): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:30:53 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 18
+[01-Mar-2024 10:30:53 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:30:53 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:24
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(24): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:32:16 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 18
+[01-Mar-2024 10:32:16 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:32:16 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:24
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(24): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:32:17 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 18
+[01-Mar-2024 10:32:17 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:32:17 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:24
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(24): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:34:17 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:34:17 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:24
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(24): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:34:19 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:34:19 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:24
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(24): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:34:20 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:34:20 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:24
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(24): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:35:43 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:35:43 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:24
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(24): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:35:46 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:35:46 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:24
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(24): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:36:34 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:36:34 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:23
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(23): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:36:35 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:36:35 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:23
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(23): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:36:35 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:36:35 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:23
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(23): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:36:35 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:36:35 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:23
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(23): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:36:36 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:36:36 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:23
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(23): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:36:36 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:36:36 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:23
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(23): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:38:13 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:38:13 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:23
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(23): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:38:34 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:38:34 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:23
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(23): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:38:34 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:38:34 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:23
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(23): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:38:34 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:38:34 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:23
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(23): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:39:53 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 10:39:53 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 10:39:55 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 10:39:55 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 10:39:56 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 10:39:56 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 10:39:56 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 10:39:56 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 10:39:56 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 10:39:56 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 10:40:58 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 10:40:58 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 10:41:01 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 10:41:01 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 10:42:48 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 18
+[01-Mar-2024 10:42:48 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '}' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:24
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(24): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:42:50 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 18
+[01-Mar-2024 10:42:50 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '}' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:24
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(24): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:42:58 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 18
+[01-Mar-2024 10:42:58 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '}' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:24
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(24): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:43:01 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 18
+[01-Mar-2024 10:43:01 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '}' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:24
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(24): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:43:18 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 18
+[01-Mar-2024 10:43:18 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '}' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:24
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(24): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:44:25 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 18
+[01-Mar-2024 10:44:25 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'FROM {  }' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:23
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(23): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:44:27 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 18
+[01-Mar-2024 10:44:27 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'FROM {  }' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:23
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(23): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:44:27 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 18
+[01-Mar-2024 10:44:27 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'FROM {  }' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:23
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(23): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:44:28 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 18
+[01-Mar-2024 10:44:28 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'FROM {  }' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:23
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(23): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:44:29 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 18
+[01-Mar-2024 10:44:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'FROM {  }' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:23
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(23): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:44:29 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 18
+[01-Mar-2024 10:44:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'FROM {  }' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:23
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(23): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:44:29 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 18
+[01-Mar-2024 10:44:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'FROM {  }' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:23
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(23): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:44:29 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 18
+[01-Mar-2024 10:44:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'FROM {  }' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:23
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(23): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 23
+[01-Mar-2024 10:46:05 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 18
+[01-Mar-2024 10:46:05 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'FROM' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:24
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(24): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 10:49:48 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 18
+[01-Mar-2024 10:49:48 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:24
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(24): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 24
+[01-Mar-2024 11:02:19 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 12
+[01-Mar-2024 11:02:19 UTC] PHP Warning:  include(connect.php): Failed to open stream: No such file or directory in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 13
+[01-Mar-2024 11:02:19 UTC] PHP Warning:  include(): Failed opening 'connect.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 13
+[01-Mar-2024 11:02:19 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 11:02:19 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 11:02:22 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 12
+[01-Mar-2024 11:02:22 UTC] PHP Warning:  include(connect.php): Failed to open stream: No such file or directory in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 13
+[01-Mar-2024 11:02:22 UTC] PHP Warning:  include(): Failed opening 'connect.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 13
+[01-Mar-2024 11:02:22 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 11:02:22 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 11:02:22 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 12
+[01-Mar-2024 11:02:22 UTC] PHP Warning:  include(connect.php): Failed to open stream: No such file or directory in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 13
+[01-Mar-2024 11:02:22 UTC] PHP Warning:  include(): Failed opening 'connect.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 13
+[01-Mar-2024 11:02:22 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 11:02:22 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 11:03:15 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 12
+[01-Mar-2024 11:03:15 UTC] PHP Warning:  include(connect.php): Failed to open stream: No such file or directory in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 13
+[01-Mar-2024 11:03:15 UTC] PHP Warning:  include(): Failed opening 'connect.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 13
+[01-Mar-2024 11:03:15 UTC] PHP Warning:  Undefined variable $conn in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 11:03:15 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 11:05:08 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 12
+[01-Mar-2024 11:05:08 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 11:05:11 UTC] PHP Parse error:  syntax error, unexpected token "or" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 11
+[01-Mar-2024 11:05:13 UTC] PHP Parse error:  syntax error, unexpected token "or" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 11
+[01-Mar-2024 11:05:20 UTC] PHP Parse error:  syntax error, unexpected token "or" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 11
+[01-Mar-2024 11:05:25 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 12
+[01-Mar-2024 11:05:25 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 11:07:07 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 12
+[01-Mar-2024 11:07:07 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 11:25:30 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 12
+[01-Mar-2024 11:25:30 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 11:25:35 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 12
+[01-Mar-2024 11:25:35 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 11:27:59 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 12
+[01-Mar-2024 11:27:59 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 11:43:47 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 12
+[01-Mar-2024 11:43:47 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 11:43:56 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 12
+[01-Mar-2024 11:43:56 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 11:45:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 12
+[01-Mar-2024 11:45:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 11:45:21 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 12
+[01-Mar-2024 11:45:21 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 15
+[01-Mar-2024 11:48:16 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[01-Mar-2024 11:48:16 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[01-Mar-2024 11:50:19 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[01-Mar-2024 11:50:19 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[01-Mar-2024 13:30:36 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[01-Mar-2024 13:30:36 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[01-Mar-2024 13:30:36 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[01-Mar-2024 13:30:36 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''name', 'age' , 'city' ) VALUES ( '', , '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[01-Mar-2024 13:34:33 UTC] PHP Warning:  Undefined array key "sname" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[01-Mar-2024 13:34:33 UTC] PHP Warning:  Undefined array key "sage" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[01-Mar-2024 13:34:33 UTC] PHP Warning:  Undefined array key "scity" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[01-Mar-2024 13:34:33 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[01-Mar-2024 13:34:40 UTC] PHP Warning:  Undefined array key "sname" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[01-Mar-2024 13:34:40 UTC] PHP Warning:  Undefined array key "sage" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[01-Mar-2024 13:34:40 UTC] PHP Warning:  Undefined array key "scity" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[01-Mar-2024 13:34:40 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[01-Mar-2024 13:44:51 UTC] PHP Warning:  Undefined array key "sid" in /home/c5991cl6vnq7/public_html/test/api/api-update.php on line 10
+[01-Mar-2024 13:44:51 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-update.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-update.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-update.php on line 18
+[01-Mar-2024 13:47:31 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-update.php on line 10
+[01-Mar-2024 13:47:31 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-update.php on line 11
+[01-Mar-2024 13:47:31 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-update.php on line 12
+[01-Mar-2024 13:47:31 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-update.php on line 13
+[01-Mar-2024 13:47:31 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' city='' WHERE id=' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-update.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-update.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-update.php on line 18
+[04-Mar-2024 10:32:16 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'api.students' doesn't exist in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:7
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php(7): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 7
+[04-Mar-2024 10:32:20 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'api.students' doesn't exist in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:7
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php(7): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 7
+[04-Mar-2024 10:32:24 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'api.students' doesn't exist in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:7
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php(7): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 7
+[04-Mar-2024 10:32:45 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'api.students' doesn't exist in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:7
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php(7): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 7
+[04-Mar-2024 11:05:15 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'api.students' doesn't exist in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php:7
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php(7): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-all.php on line 7
+[04-Mar-2024 11:10:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 11:10:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 11:10:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 11:10:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[04-Mar-2024 11:10:31 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 11:10:31 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 11:10:31 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 11:10:31 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[04-Mar-2024 11:11:20 UTC] PHP Warning:  Undefined array key "sname" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 11:11:20 UTC] PHP Warning:  Undefined array key "sage" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 11:11:20 UTC] PHP Warning:  Undefined array key "scity" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 11:11:20 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[04-Mar-2024 11:14:21 UTC] PHP Warning:  Undefined array key "sname" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 11:14:21 UTC] PHP Warning:  Undefined array key "sage" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 11:14:21 UTC] PHP Warning:  Undefined array key "scity" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 11:14:21 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[04-Mar-2024 11:15:03 UTC] PHP Warning:  Undefined array key "sname" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 11:15:03 UTC] PHP Warning:  Undefined array key "sage" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 11:15:03 UTC] PHP Warning:  Undefined array key "scity" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 11:15:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[04-Mar-2024 11:16:42 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 11:16:42 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 11:16:42 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 11:16:42 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[04-Mar-2024 11:52:05 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 11:52:05 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 11:52:05 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 11:52:05 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[04-Mar-2024 11:52:36 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 11:52:36 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 11:52:36 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 11:52:36 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[04-Mar-2024 11:54:18 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 11:54:18 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 11:54:18 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 11:54:18 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[04-Mar-2024 11:54:43 UTC] PHP Warning:  Undefined array key "sname" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 11:54:43 UTC] PHP Warning:  Undefined array key "sage" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 11:54:43 UTC] PHP Warning:  Undefined array key "scity" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 11:54:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[04-Mar-2024 11:57:45 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 11:57:45 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 11:57:45 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 11:57:45 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[04-Mar-2024 11:59:07 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 11:59:07 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 11:59:07 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 11:59:07 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[04-Mar-2024 11:59:32 UTC] PHP Warning:  Undefined array key "sname" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 11:59:32 UTC] PHP Warning:  Undefined array key "sage" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 11:59:32 UTC] PHP Warning:  Undefined array key "scity" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 11:59:32 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[04-Mar-2024 12:00:30 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 12:00:30 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 12:00:30 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 12:00:30 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[04-Mar-2024 12:00:43 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 12:00:43 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 12:00:43 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 12:00:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[04-Mar-2024 12:05:04 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 12:05:04 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 12:05:04 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 12:05:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[04-Mar-2024 12:05:36 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 12:05:36 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 12:05:36 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 12:05:36 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[04-Mar-2024 12:06:08 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 12:06:08 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 12:06:08 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 12:06:08 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[04-Mar-2024 12:06:19 UTC] PHP Warning:  Undefined array key "sname" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 12:06:19 UTC] PHP Warning:  Undefined array key "sage" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 12:06:19 UTC] PHP Warning:  Undefined array key "scity" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 12:06:19 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[04-Mar-2024 12:07:31 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 12:07:31 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 12:07:31 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 12:07:31 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[04-Mar-2024 12:07:44 UTC] PHP Warning:  Undefined array key "sname" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 12:07:44 UTC] PHP Warning:  Undefined array key "sage" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 12:07:44 UTC] PHP Warning:  Undefined array key "scity" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 12:07:44 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[04-Mar-2024 12:08:53 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 12:08:53 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 12:08:53 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 12:08:53 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[04-Mar-2024 12:12:05 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 12:12:05 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 12:12:05 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 12:12:05 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[04-Mar-2024 12:12:27 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 12:12:27 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 12:12:27 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 12:12:27 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[04-Mar-2024 12:12:43 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 12:12:43 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 12:12:43 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 12:12:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[04-Mar-2024 12:15:04 UTC] PHP Warning:  Undefined array key "sname" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 12:15:04 UTC] PHP Warning:  Undefined array key "sage" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 12:15:04 UTC] PHP Warning:  Undefined array key "scity" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 12:15:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[04-Mar-2024 12:15:23 UTC] PHP Warning:  Undefined array key "sname" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
+[04-Mar-2024 12:15:23 UTC] PHP Warning:  Undefined array key "sage" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 12
+[04-Mar-2024 12:15:23 UTC] PHP Warning:  Undefined array key "scity" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 13
+[04-Mar-2024 12:15:23 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ' '' )' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-insert.php:18
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-insert.php(18): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 18
+[05-Mar-2024 13:49:12 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[05-Mar-2024 13:49:12 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[05-Mar-2024 13:49:16 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[05-Mar-2024 13:49:16 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[05-Mar-2024 13:49:19 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[05-Mar-2024 13:49:19 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[05-Mar-2024 13:49:21 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[05-Mar-2024 13:49:21 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[05-Mar-2024 13:50:05 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[05-Mar-2024 13:50:05 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 07:06:03 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 07:06:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 07:06:13 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 07:06:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 07:06:56 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 07:06:56 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 07:07:00 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 07:07:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 07:50:15 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 07:50:15 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 07:57:26 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 07:57:26 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 07:57:38 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 07:57:38 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 07:59:09 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 07:59:09 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 07:59:17 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 07:59:17 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 08:06:31 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 08:06:31 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 08:06:39 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 08:06:39 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 08:07:33 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 08:07:33 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 08:08:48 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 08:08:48 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 08:10:14 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 08:10:14 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 08:45:51 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 08:45:51 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 08:48:28 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 08:48:28 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 08:50:27 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 08:50:27 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 08:52:48 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 08:52:48 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 08:53:08 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 08:53:08 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 08:53:23 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 08:53:23 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 08:54:32 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 08:54:32 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 08:54:43 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 08:54:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 08:57:37 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 08:57:37 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 08:57:47 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 08:57:47 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 08:58:03 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 08:58:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 09:01:19 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 09:01:19 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 09:27:22 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 09:27:22 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 09:27:28 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 09:27:28 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 09:53:25 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 09:53:25 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 09:56:16 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 09:56:16 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 09:57:07 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 09:57:07 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 09:58:00 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 09:58:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 10:01:42 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 10:01:42 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 10:01:45 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 10:01:45 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 10:01:53 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 10:01:53 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 10:02:05 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 10:02:05 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 10:02:14 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 10:02:14 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 10:03:03 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 10:03:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 10:03:19 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 10:03:19 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 10:03:56 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 10:03:56 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 10:04:20 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 10:04:20 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 10:12:15 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 10:12:15 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 10:17:35 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 10:17:35 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 10:17:36 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 10:17:36 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 10:17:37 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 10:17:37 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 10:18:43 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 10:18:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 11:03:37 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 11:03:37 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 11:04:39 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 11:04:39 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 11:07:32 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 11:07:32 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 11:08:30 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 11:08:30 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 11:48:01 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 11:48:01 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[06-Mar-2024 12:37:34 UTC] PHP Warning:  Undefined array key "id" in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 5
+[06-Mar-2024 12:37:34 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php:9
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php(9): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-fetch-single.php on line 9
+[12-Mar-2024 10:10:28 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-delete.php on line 10
+[12-Mar-2024 10:10:28 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-delete.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-delete.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-delete.php on line 15
+[12-Mar-2024 10:12:32 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-delete.php on line 10
+[12-Mar-2024 10:12:32 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-delete.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-delete.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-delete.php on line 15
+[12-Mar-2024 10:14:43 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-delete.php on line 10
+[12-Mar-2024 10:14:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-delete.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-delete.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-delete.php on line 15
+[12-Mar-2024 11:31:17 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-delete.php on line 10
+[12-Mar-2024 11:31:17 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-delete.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-delete.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-delete.php on line 15
+[12-Mar-2024 11:31:20 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-delete.php on line 10
+[12-Mar-2024 11:31:20 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-delete.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-delete.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-delete.php on line 15
+[12-Mar-2024 11:31:27 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-delete.php on line 10
+[12-Mar-2024 11:31:27 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-delete.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-delete.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-delete.php on line 15
+[12-Mar-2024 11:31:32 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-delete.php on line 10
+[12-Mar-2024 11:31:32 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1 in /home/c5991cl6vnq7/public_html/test/api/api-delete.php:15
+Stack trace:
+#0 /home/c5991cl6vnq7/public_html/test/api/api-delete.php(15): mysqli_query()
+#1 {main}
+  thrown in /home/c5991cl6vnq7/public_html/test/api/api-delete.php on line 15
+[13-Mar-2024 11:36:39 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-search.php on line 5
+[13-Mar-2024 11:37:23 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-search.php on line 5
+[13-Mar-2024 11:37:37 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-search.php on line 5
+[13-Mar-2024 11:40:51 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-search.php on line 5
+[13-Mar-2024 11:41:10 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/c5991cl6vnq7/public_html/test/api/api-search.php on line 5
+[18-Mar-2024 12:00:32 UTC] PHP Warning:  Undefined array key "sname" in /home/c5991cl6vnq7/public_html/test/api/api-insert.php on line 11
